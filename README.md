@@ -1,5 +1,13 @@
-# datascienceprojects
-This is my test data science projects.
+# Data science projects
 
-We will create multiple files under this repo. We will also upload all the machine learning projects here
-1. We have the git cheatcode to help you when you feel lost or want to remind yourself about git
+Notebooks and notes for learning data science.
+
+- `Introtomachinelearning.ipynb`: exploring and cleaning a dataset with pandas and seaborn, using San Francisco public salary records
+- `Git Cheat Code.md`: Git commands to look up when you get stuck
+
+## Run it
+
+```bash
+pip install pandas seaborn matplotlib notebook
+jupyter notebook
+```
